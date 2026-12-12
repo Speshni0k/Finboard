@@ -10,7 +10,7 @@
 
 ## What's inside
 
-Five pages, and everything on them works without a server. All data comes from a JSON file in the project, and your changes are saved in the browser, so they are still there after a reload.
+Eight pages, and everything on them works without a server. All data comes from a JSON file in the project, and your changes are saved in the browser, so they are still there after a reload.
 
 ### Transactions you can search
 
@@ -32,13 +32,23 @@ Add a new card: the form checks the name, the card number (16 digits plus the Lu
 
 ![Settings page with the profile form](docs/images/settings.png)
 
+### Investments, loans and services
+
+The **Investments** page shows yearly and monthly charts, your investments and trending stocks. On **Loans**, press **Repay** and one monthly payment goes from your card to the loan: "Left to repay" and the totals go down, and the payment appears in your transactions. On **Services**, **View Details** opens a short description of each bank service.
+
+| Investments | Loans |
+|---|---|
+| ![Investments page](docs/images/investments.png) | ![Loans page](docs/images/loans.png) |
+
+![Services page](docs/images/services.png)
+
 ### On phones and tablets
 
-The Figma file has only a desktop frame, so the tablet and phone layouts are my own. On small screens the sidebar hides behind a burger menu, the cards scroll sideways, and the transaction table turns into a list.
+The Figma file also has tablet (1024 px) and phone (375 px) frames, and the small-screen layouts are based on them. On small screens the sidebar hides behind a burger menu, cards slide sideways, and wide tables keep only the main columns.
 
-| Dashboard | Transactions | Settings |
-|---|---|---|
-| ![Phone dashboard](docs/images/phone-home.png) | ![Phone transactions](docs/images/phone-transactions.png) | ![Phone settings](docs/images/phone-settings.png) |
+| Dashboard | Transactions | Loans | Settings |
+|---|---|---|---|
+| ![Phone dashboard](docs/images/phone-home.png) | ![Phone transactions](docs/images/phone-transactions.png) | ![Phone loans](docs/images/phone-loans.png) | ![Phone settings](docs/images/phone-settings.png) |
 
 ## What makes it special
 
@@ -66,11 +76,12 @@ src/
   data/db.json      mock data: cards, transactions, contacts, charts
   store.jsx         app state, saving to localStorage, reset
   components/       layout, charts, bank card, form fields
-  pages/            Dashboard, Transactions, Accounts, CreditCards, Settings
+  pages/            Dashboard, Transactions, Accounts, Investments,
+                    CreditCards, Loans, Services, Settings
 ```
 
 ## Credits
 
-- UI design: **Divus Motion**, Figma Community, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes from the original: the brand name is now "Finboard", it is coded as a React app, there are tablet and phone layouts, working forms, filters and chart switches, and a few small icons are redrawn.
+- UI design: **Divus Motion**, Figma Community, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes from the original: the brand name is now "Finboard", it is coded as a React app, forms, filters, loan payments and chart switches work, and a few small icons are redrawn. The design has no screen for "My Privileges", so that menu item stays inactive.
 - Photos: from the same Figma file.
 - This is a portfolio project. It is not a template for sale.

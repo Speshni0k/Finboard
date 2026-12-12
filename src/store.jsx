@@ -70,6 +70,28 @@ export function StoreProvider({ children }) {
           ],
         })),
 
+      // Pays one installment of a loan from a card: the debt and the card balance go down
+      repayLoan: ({ loanId, amount, cardId }) =>
+        setState((s) => ({
+          ...s,
+          loans: s.loans.map((l) => (l.id === loanId ? { ...l, left: round(l.left - amount) } : l)),
+          cards: s.cards.map((c) => (c.id === cardId ? { ...c, balance: round(c.balance - amount) } : c)),
+          transactions: [
+            {
+              id: uid('t'),
+              desc: 'Loan repayment',
+              txId: `#${Math.floor(10000000 + Math.random() * 89999999)}`,
+              type: 'Bill',
+              method: 'card',
+              cardId,
+              date: localIso(new Date()),
+              amount: -amount,
+              status: 'Completed',
+            },
+            ...s.transactions,
+          ],
+        })),
+
       toggleBlock: (cardId) =>
         setState((s) => ({
           ...s,

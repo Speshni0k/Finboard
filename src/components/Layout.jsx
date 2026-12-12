@@ -7,10 +7,10 @@ const NAV = [
   { to: '/', label: 'Dashboard', icon: 'nav-home.svg', title: 'Overview' },
   { to: '/transactions', label: 'Transactions', icon: 'nav-transfer.svg' },
   { to: '/accounts', label: 'Accounts', icon: 'nav-user.svg' },
-  { label: 'Investments', icon: 'nav-invest.svg' },
+  { to: '/investments', label: 'Investments', icon: 'nav-invest.svg' },
   { to: '/credit-cards', label: 'Credit Cards', icon: 'nav-cards.svg' },
-  { label: 'Loans', icon: 'nav-loan.svg' },
-  { label: 'Services', icon: 'nav-services.svg' },
+  { to: '/loans', label: 'Loans', icon: 'nav-loan.svg' },
+  { to: '/services', label: 'Services', icon: 'nav-services.svg' },
   { label: 'My Privileges', icon: 'nav-privileges.svg' },
   { to: '/settings', label: 'Setting', icon: 'nav-settings.svg' },
 ]
@@ -78,7 +78,7 @@ export default function Layout() {
                     {n.label}
                   </NavLink>
                 ) : (
-                  <span className="nav-link is-disabled" aria-disabled="true" title="Not part of this demo">
+                  <span className="nav-link is-disabled" aria-disabled="true" title="This page is not in the design">
                     <MaskIcon name={n.icon} />
                     {n.label}
                   </span>

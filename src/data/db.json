@@ -713,6 +713,353 @@
           "credit": 1100
         }
       ]
+    },
+    "yearlyInvestment": [
+      {
+        "x": 2016,
+        "v": 5000
+      },
+      {
+        "x": 2017,
+        "v": 22000
+      },
+      {
+        "x": 2018,
+        "v": 16000
+      },
+      {
+        "x": 2019,
+        "v": 36000
+      },
+      {
+        "x": 2020,
+        "v": 20000
+      },
+      {
+        "x": 2021,
+        "v": 29000
+      }
+    ],
+    "monthlyRevenue": [
+      {
+        "x": 2016.0,
+        "v": 12000
+      },
+      {
+        "x": 2016.278,
+        "v": 15000
+      },
+      {
+        "x": 2016.556,
+        "v": 14000
+      },
+      {
+        "x": 2016.833,
+        "v": 21000
+      },
+      {
+        "x": 2017.111,
+        "v": 15000
+      },
+      {
+        "x": 2017.389,
+        "v": 13000
+      },
+      {
+        "x": 2017.667,
+        "v": 24000
+      },
+      {
+        "x": 2017.944,
+        "v": 30000
+      },
+      {
+        "x": 2018.222,
+        "v": 32000
+      },
+      {
+        "x": 2018.5,
+        "v": 24000
+      },
+      {
+        "x": 2018.778,
+        "v": 22000
+      },
+      {
+        "x": 2019.056,
+        "v": 28000
+      },
+      {
+        "x": 2019.333,
+        "v": 27000
+      },
+      {
+        "x": 2019.611,
+        "v": 21000
+      },
+      {
+        "x": 2019.889,
+        "v": 20000
+      },
+      {
+        "x": 2020.167,
+        "v": 22500
+      },
+      {
+        "x": 2020.444,
+        "v": 15000
+      },
+      {
+        "x": 2020.722,
+        "v": 17000
+      },
+      {
+        "x": 2021.0,
+        "v": 33000
+      }
+    ]
+  },
+  "loans": [
+    {
+      "id": "l1",
+      "amount": 100000,
+      "left": 40500,
+      "months": 8,
+      "rate": 12,
+      "installment": 2000
+    },
+    {
+      "id": "l2",
+      "amount": 500000,
+      "left": 250000,
+      "months": 36,
+      "rate": 10,
+      "installment": 8000
+    },
+    {
+      "id": "l3",
+      "amount": 900000,
+      "left": 40500,
+      "months": 12,
+      "rate": 12,
+      "installment": 5000
+    },
+    {
+      "id": "l4",
+      "amount": 50000,
+      "left": 40500,
+      "months": 25,
+      "rate": 5,
+      "installment": 2000
+    },
+    {
+      "id": "l5",
+      "amount": 50000,
+      "left": 40500,
+      "months": 5,
+      "rate": 16,
+      "installment": 10000
+    },
+    {
+      "id": "l6",
+      "amount": 80000,
+      "left": 25500,
+      "months": 14,
+      "rate": 8,
+      "installment": 2000
+    },
+    {
+      "id": "l7",
+      "amount": 12000,
+      "left": 5500,
+      "months": 9,
+      "rate": 13,
+      "installment": 500
+    },
+    {
+      "id": "l8",
+      "amount": 160000,
+      "left": 100800,
+      "months": 3,
+      "rate": 12,
+      "installment": 900
     }
-  }
+  ],
+  "investments": {
+    "my": [
+      {
+        "id": "i1",
+        "name": "Apple Store",
+        "category": "E-commerce, Marketplace",
+        "icon": "apple",
+        "value": 54000,
+        "ret": 16
+      },
+      {
+        "id": "i2",
+        "name": "Samsung Mobile",
+        "category": "E-commerce, Marketplace",
+        "icon": "google",
+        "value": 25300,
+        "ret": -4
+      },
+      {
+        "id": "i3",
+        "name": "Tesla Motors",
+        "category": "Electric Vehicles",
+        "icon": "tesla",
+        "value": 8200,
+        "ret": 25
+      }
+    ],
+    "trending": [
+      {
+        "name": "Trivago",
+        "price": 520,
+        "ret": 5
+      },
+      {
+        "name": "Canon",
+        "price": 480,
+        "ret": 10
+      },
+      {
+        "name": "Uber Food",
+        "price": 350,
+        "ret": -3
+      },
+      {
+        "name": "Nokia",
+        "price": 940,
+        "ret": 2
+      },
+      {
+        "name": "Tiktok",
+        "price": 670,
+        "ret": -12
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": "s1",
+      "name": "Business loans",
+      "icon": "hand",
+      "facts": [
+        [
+          "From 6.9%",
+          "Interest rate"
+        ],
+        [
+          "Up to $500K",
+          "Loan amount"
+        ],
+        [
+          "24 hours",
+          "Decision time"
+        ]
+      ],
+      "about": "Money to grow your company: buy equipment, open a new place or cover a busy season."
+    },
+    {
+      "id": "s2",
+      "name": "Checking accounts",
+      "icon": "briefcase",
+      "facts": [
+        [
+          "$0",
+          "Monthly fee"
+        ],
+        [
+          "Free",
+          "Debit card"
+        ],
+        [
+          "Instant",
+          "Transfers"
+        ]
+      ],
+      "about": "An everyday account for salary, bills and card payments, with free transfers between your cards."
+    },
+    {
+      "id": "s3",
+      "name": "Savings accounts",
+      "icon": "chart",
+      "facts": [
+        [
+          "4.1%",
+          "Yearly interest"
+        ],
+        [
+          "$10",
+          "Minimum deposit"
+        ],
+        [
+          "Any time",
+          "Withdrawals"
+        ]
+      ],
+      "about": "Put money aside and watch it grow. Interest is added every month."
+    },
+    {
+      "id": "s4",
+      "name": "Debit and credit cards",
+      "icon": "user",
+      "facts": [
+        [
+          "Up to 2%",
+          "Cashback"
+        ],
+        [
+          "Contactless",
+          "Payments"
+        ],
+        [
+          "5 min",
+          "Virtual card"
+        ]
+      ],
+      "about": "Physical and virtual cards for shopping online and in stores, with cashback on every purchase."
+    },
+    {
+      "id": "s5",
+      "name": "Life Insurance",
+      "icon": "shield",
+      "facts": [
+        [
+          "From $12",
+          "Per month"
+        ],
+        [
+          "Up to $1M",
+          "Coverage"
+        ],
+        [
+          "No",
+          "Medical exam"
+        ]
+      ],
+      "about": "Protection for your family. Choose the coverage and pay monthly or yearly."
+    },
+    {
+      "id": "s6",
+      "name": "Business loans",
+      "icon": "hand",
+      "facts": [
+        [
+          "From 7.5%",
+          "Interest rate"
+        ],
+        [
+          "Up to 5 years",
+          "Term"
+        ],
+        [
+          "No",
+          "Hidden fees"
+        ]
+      ],
+      "about": "Long-term loans for bigger plans, with a fixed monthly payment."
+    }
+  ]
 }

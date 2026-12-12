@@ -122,3 +122,17 @@ export const bind = (form, setForm, errors, name) => ({
   'aria-describedby': errors[name] ? `${name}-err` : undefined,
   onChange: (e) => setForm((f) => ({ ...f, [name]: e.target.value })),
 })
+
+// Soft-coloured circle with a one-colour icon (stats on Investments, Loans, Services)
+export const TINT = {
+  teal: { background: '#DCFAF8', color: '#16DBCC' },
+  pink: { background: '#FFE0EB', color: '#FF82AC' },
+  blue: { background: '#E7EDFF', color: '#396AFF' },
+  yellow: { background: '#FFF5D9', color: '#FFBB38' },
+}
+
+export const IconChip = ({ icon, tint, size = 30, className = 'stat__icon' }) => (
+  <span className={className} style={TINT[tint]}>
+    <MaskIcon name={icon} size={size} />
+  </span>
+)

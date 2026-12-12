@@ -7,6 +7,8 @@ import {
   CartesianGrid,
   Cell,
   LabelList,
+  Line,
+  LineChart,
   Pie,
   PieChart,
   ResponsiveContainer,
@@ -109,6 +111,30 @@ export function BalanceChart({ data }) {
         <Tooltip {...TOOLTIP} cursor={{ stroke: '#1814F3', strokeDasharray: '4 4' }} />
         <Area isAnimationActive={ANIM} type="monotone" dataKey="v" name="Balance" stroke="#1814F3" strokeWidth={3} fill="url(#balanceFill)" />
       </AreaChart>
+    </ResponsiveContainer>
+  )
+}
+
+// Investments page: yellow broken line with dots (yearly) or a smooth teal line (monthly)
+export function InvestLineChart({ data, color, smooth = false }) {
+  return (
+    <ResponsiveContainer width="100%" height="100%">
+      <LineChart data={data} margin={{ top: 10, right: 16, left: 0, bottom: 0 }}>
+        <CartesianGrid stroke="#DFE5EE" strokeDasharray="4 4" vertical={!smooth} />
+        <XAxis dataKey="x" type="number" domain={[2016, 2021]} ticks={[2016, 2017, 2018, 2019, 2020, 2021]} {...AXIS} dy={8} />
+        <YAxis {...AXIS} domain={[0, 40000]} ticks={[0, 10000, 20000, 30000, 40000]} tickFormatter={(v) => money(v)} width={64} />
+        <Tooltip {...TOOLTIP} cursor={{ stroke: color, strokeDasharray: '4 4' }} labelFormatter={(x) => Math.floor(x)} />
+        <Line
+          isAnimationActive={ANIM}
+          type={smooth ? 'monotone' : 'linear'}
+          dataKey="v"
+          name={smooth ? 'Revenue' : 'Invested'}
+          stroke={color}
+          strokeWidth={3}
+          dot={smooth ? false : { r: 6, fill: '#fff', stroke: color, strokeWidth: 3 }}
+          activeDot={{ r: 7 }}
+        />
+      </LineChart>
     </ResponsiveContainer>
   )
 }

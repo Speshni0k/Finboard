@@ -981,6 +981,8 @@ select.input,
     padding: 0 var(--pad) 6px;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
+    /* snap to the page padding, not to the screen edge */
+    scroll-padding-inline: var(--pad);
     scrollbar-width: none;
   }
 
