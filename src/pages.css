@@ -1,0 +1,995 @@
+/* ---------- Dashboard ---------- */
+.dashboard {
+  grid-template-columns: minmax(0, 445fr) minmax(0, 255fr) minmax(0, 350fr);
+  grid-template-areas:
+    'cards cards recent'
+    'weekly weekly expense'
+    'transfer balance balance';
+}
+
+.area-cards { grid-area: cards; }
+.area-recent { grid-area: recent; }
+.area-weekly { grid-area: weekly; }
+.area-expense { grid-area: expense; }
+.area-transfer { grid-area: transfer; }
+.area-balance { grid-area: balance; }
+.area-table { grid-area: table; }
+.area-stats { grid-area: stats; }
+.area-last { grid-area: last; }
+.area-mycard { grid-area: mycard; }
+.area-debit { grid-area: debit; }
+.area-invoices { grid-area: invoices; }
+.area-list { grid-area: list; }
+.area-add { grid-area: add; }
+.area-setting { grid-area: setting; }
+
+.recent-list {
+  display: grid;
+  align-content: center;
+  gap: 10px;
+  padding: 20px 24px;
+}
+
+.recent-list li {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.recent-list__text {
+  flex: 1;
+  min-width: 0;
+}
+
+.recent-list__text strong,
+.last-list__desc strong,
+.invoice-list strong {
+  display: block;
+  overflow: hidden;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.recent-list__text span,
+.last-list__desc span,
+.invoice-list li > div span {
+  display: block;
+  margin-top: 6px;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.recent-list li > span:last-child {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.chart--weekly {
+  height: 230px;
+  margin-top: 10px;
+}
+
+.chart--pie {
+  height: 270px;
+  margin: auto 0;
+}
+
+.chart--balance {
+  height: 225px;
+}
+
+/* Quick transfer */
+.transfer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  padding: 30px 25px;
+}
+
+.transfer__people {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.person {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+  padding: 0 4px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.person .avatar {
+  margin-bottom: 11px;
+  transition: transform 0.2s;
+}
+
+.person:hover .avatar {
+  transform: scale(1.04);
+}
+
+.person strong {
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.person span {
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.person.is-selected strong {
+  font-weight: 700;
+}
+
+.person.is-selected span {
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.next-btn {
+  flex-shrink: 0;
+  width: 50px;
+  height: 50px;
+  margin-top: -40px;
+}
+
+.next-btn img {
+  margin: -12px 0 0 -12px;
+}
+
+.transfer__row {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.transfer__row label {
+  font-size: 16px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.amount {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  height: 50px;
+  border: 1px solid transparent;
+  border-radius: 50px;
+  background: #edf1f7;
+}
+
+.amount input {
+  flex: 1;
+  min-width: 0;
+  padding: 0 0 0 30px;
+  border: 0;
+  outline: 0;
+  background: none;
+  font-size: 16px;
+  color: var(--muted);
+}
+
+.btn--send {
+  height: 50px;
+  padding: 0 24px;
+  border-radius: 50px;
+  font-size: 16px;
+  box-shadow: 4px 4px 18px -2px rgba(231, 228, 232, 0.8);
+}
+
+/* ---------- Transactions ---------- */
+.transactions {
+  grid-template-areas:
+    'cards cards expense'
+    'table table table';
+}
+
+.chart--my-expense {
+  height: 175px;
+  margin: auto 0;
+}
+
+.tabs-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin: -4px 0 24px;
+  border-bottom: 1px solid #ebeef2;
+}
+
+.tabs-row .tabs {
+  gap: 45px;
+  border: 0;
+}
+
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 8px;
+}
+
+.filters .select {
+  width: auto;
+  height: 38px;
+  font-size: 14px;
+}
+
+.chip {
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: #e7edff;
+  font-size: 14px;
+  color: var(--primary);
+  white-space: nowrap;
+}
+
+.table-panel {
+  padding: 10px 30px;
+  overflow-x: auto;
+}
+
+.tx-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+.tx-table th {
+  padding: 12px 10px 12px 0;
+  border-bottom: 1px solid var(--line);
+  font-weight: 500;
+  color: var(--muted);
+  text-align: left;
+}
+
+.tx-table td {
+  height: 66px;
+  padding-right: 10px;
+  border-bottom: 1px solid #f2f4f7;
+}
+
+.tx-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.tx-table td:nth-child(6) {
+  font-weight: 500;
+}
+
+.tx-desc {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.tx-desc strong {
+  font-weight: 400;
+}
+
+.empty {
+  text-align: center;
+  color: var(--muted);
+}
+
+.pager {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 4px;
+  margin-top: 30px;
+}
+
+.pager button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 10px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--primary);
+}
+
+.pager button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.pager img {
+  width: 12px;
+  height: 7px;
+  transform: rotate(-90deg);
+}
+
+.pager img.flip {
+  transform: rotate(90deg);
+}
+
+.pager__num {
+  justify-content: center;
+  min-width: 40px;
+}
+
+.pager__num[aria-current='page'] {
+  background: var(--primary);
+  color: var(--white);
+}
+
+/* ---------- Accounts ---------- */
+.accounts {
+  grid-template-areas:
+    'stats stats stats'
+    'last last mycard'
+    'debit debit invoices';
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--gap);
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  height: 120px;
+  padding: 0 25px 0 36px;
+}
+
+.stat__icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+
+.stat > img {
+  flex-shrink: 0;
+}
+
+.stat span {
+  font-size: 16px;
+  color: var(--muted);
+}
+
+.stat strong {
+  display: block;
+  margin-top: 4px;
+  font-size: 25px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.last-list,
+.invoice-list {
+  display: grid;
+  align-content: center;
+  gap: 10px;
+  padding: 20px 25px;
+}
+
+.last-list li {
+  display: grid;
+  grid-template-columns: 55px minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 25px;
+  font-size: 16px;
+}
+
+.amount-cell {
+  font-weight: 500;
+  text-align: right;
+}
+
+.area-mycard .bank-card {
+  flex: none;
+}
+
+.debit-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 16px;
+  color: var(--muted);
+}
+
+.debit-head b {
+  font-weight: 400;
+  color: var(--title);
+}
+
+.chart--debit {
+  height: 260px;
+  margin-top: 16px;
+}
+
+.invoice-list {
+  gap: 20px;
+}
+
+.invoice-list li {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.invoice-list li > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.invoice-list strong {
+  color: var(--text);
+}
+
+/* ---------- Credit cards ---------- */
+.credit {
+  grid-template-areas:
+    'cards cards cards'
+    'stats list list'
+    'add add setting';
+}
+
+.cards-row--all {
+  flex-wrap: wrap;
+}
+
+.cards-row--all .bank-card {
+  flex: 0 1 calc((100% - 2 * var(--gap)) / 3);
+}
+
+.chart--donut {
+  height: 210px;
+}
+
+.legend--grid {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  justify-content: center;
+  gap: 10px 50px;
+  margin-top: 10px;
+}
+
+.card-list {
+  display: grid;
+  gap: 15px;
+}
+
+.card-list__item {
+  padding: 15px 25px;
+  border: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.card-list__item.is-selected {
+  border-color: #e7edff;
+}
+
+.card-list__row {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.card-list__row .tx-icon {
+  width: 60px;
+  height: 60px;
+}
+
+.card-list dl {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  justify-content: space-between;
+  gap: 16px;
+  min-width: 0;
+}
+
+.card-list dt {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.card-list dd {
+  margin-top: 6px;
+  overflow: hidden;
+  font-size: 15px;
+  color: var(--muted);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.card-list__details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 30px;
+  margin: 14px 0 0 85px;
+  padding-top: 14px;
+  border-top: 1px solid #f2f4f7;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.card-list__details b {
+  font-weight: 500;
+  color: var(--title);
+}
+
+.add-card {
+  padding: 30px;
+}
+
+.add-card__intro {
+  margin-bottom: 25px;
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.add-card .btn {
+  margin-top: 26px;
+}
+
+.setting-list {
+  display: grid;
+  gap: 4px;
+  padding: 20px 25px;
+}
+
+.setting-list button {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+  padding: 6px;
+  border-radius: 20px;
+  text-align: left;
+  transition: background 0.2s;
+}
+
+.setting-list button:hover {
+  background: var(--bg);
+}
+
+.setting-list strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.setting-list small {
+  display: block;
+  margin-top: 6px;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.c-yellow {
+  color: #ffbb38;
+}
+
+.g-icon {
+  font: 700 24px 'Inter', sans-serif;
+  color: #ff82ac;
+}
+
+/* ---------- Settings ---------- */
+.settings {
+  padding: 37px 30px 40px;
+}
+
+.settings .tabs {
+  margin-bottom: 40px;
+  gap: 45px;
+}
+
+.profile {
+  display: grid;
+  grid-template-columns: 130px minmax(0, 1fr);
+  gap: 0 57px;
+}
+
+.profile .form-actions {
+  grid-column: 2;
+}
+
+.profile__photo {
+  position: relative;
+  width: 90px;
+  height: 90px;
+}
+
+.photo-edit {
+  position: absolute;
+  right: -4px;
+  bottom: 4px;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 1199px) {
+  .dashboard {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas:
+      'cards cards'
+      'recent expense'
+      'weekly weekly'
+      'transfer transfer'
+      'balance balance';
+  }
+
+  .transactions,
+  .accounts,
+  .credit {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .transactions {
+    grid-template-areas:
+      'cards cards'
+      'expense expense'
+      'table table';
+  }
+
+  .accounts {
+    grid-template-areas:
+      'stats stats'
+      'last last'
+      'mycard invoices'
+      'debit debit';
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .last-list li {
+    grid-template-columns: 55px minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) auto;
+    gap: 16px;
+  }
+
+  .credit {
+    grid-template-areas:
+      'cards cards'
+      'stats setting'
+      'list list'
+      'add add';
+  }
+
+  .cards-row--all .bank-card {
+    flex-basis: calc((100% - var(--gap)) / 2);
+  }
+
+  .card-list dl {
+    grid-template-columns: repeat(3, auto);
+  }
+
+  .profile {
+    gap: 0 30px;
+  }
+}
+
+/* ---------- Phone ---------- */
+@media (max-width: 767px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 22px;
+  }
+
+  .dashboard {
+    grid-template-areas: 'cards' 'recent' 'weekly' 'expense' 'transfer' 'balance';
+  }
+
+  .transactions {
+    grid-template-areas: 'cards' 'expense' 'table';
+  }
+
+  .accounts {
+    grid-template-areas: 'stats' 'last' 'mycard' 'debit' 'invoices';
+  }
+
+  .credit {
+    grid-template-areas: 'cards' 'stats' 'list' 'add' 'setting';
+  }
+
+  .cards-row--all {
+    flex-wrap: nowrap;
+  }
+
+  .cards-row--all .bank-card {
+    flex: 0 0 265px;
+  }
+
+  .area-mycard .bank-card {
+    height: 170px;
+  }
+
+  .recent-list,
+  .last-list,
+  .invoice-list,
+  .setting-list {
+    padding: 15px;
+  }
+
+  .tx-icon {
+    width: 50px;
+    height: 50px;
+  }
+
+  .recent-list__text strong,
+  .last-list__desc strong,
+  .invoice-list strong,
+  .setting-list strong,
+  .card-list dt {
+    font-size: 14px;
+  }
+
+  .recent-list__text span,
+  .last-list__desc span,
+  .invoice-list li > div span,
+  .setting-list small,
+  .card-list dd,
+  .recent-list li > span:last-child {
+    font-size: 12px;
+  }
+
+  .section__head {
+    flex-wrap: wrap;
+  }
+
+  .chart--weekly {
+    height: 200px;
+  }
+
+  .chart--pie {
+    height: 240px;
+  }
+
+  .chart--balance,
+  .chart--debit {
+    height: 200px;
+  }
+
+  .transfer {
+    gap: 20px;
+    padding: 20px 15px;
+  }
+
+  .person .avatar {
+    zoom: 0.72;
+  }
+
+  .person strong {
+    font-size: 12px;
+  }
+
+  .person span {
+    font-size: 12px;
+  }
+
+  .next-btn {
+    margin-top: -36px;
+  }
+
+  .transfer__row {
+    gap: 12px;
+  }
+
+  .transfer__row label {
+    font-size: 12px;
+  }
+
+  .amount,
+  .btn--send {
+    height: 40px;
+  }
+
+  .amount input {
+    padding-left: 16px;
+    font-size: 12px;
+  }
+
+  .btn--send {
+    width: auto;
+    padding: 0 16px;
+    font-size: 13px;
+  }
+
+  .tabs-row {
+    flex-direction: column;
+    align-items: stretch;
+    margin-bottom: 16px;
+    border: 0;
+  }
+
+  .tabs-row .tabs {
+    gap: 0;
+    justify-content: space-between;
+    border-bottom: 1px solid #ebeef2;
+  }
+
+  .filters {
+    padding: 0;
+  }
+
+  .filters .select {
+    flex: 1;
+  }
+
+  .table-panel {
+    padding: 6px 15px;
+  }
+
+  .tx-table thead,
+  .tx-table td:nth-child(2),
+  .tx-table td:nth-child(3),
+  .tx-table td:nth-child(4),
+  .tx-table td:nth-child(5),
+  .tx-table td:nth-child(7) {
+    display: none;
+  }
+
+  .tx-table td {
+    height: 60px;
+    font-size: 14px;
+  }
+
+  .tx-table td:nth-child(6) {
+    text-align: right;
+  }
+
+  .tx-desc span {
+    margin-top: 4px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .tx-desc img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .pager {
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 16px;
+  }
+
+  .pager button {
+    height: 32px;
+    padding: 0 6px;
+    font-size: 13px;
+  }
+
+  .pager__num {
+    min-width: 32px;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .stat {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    height: auto;
+    padding: 15px;
+  }
+
+  .stat > img,
+  .stat__icon {
+    width: 45px;
+    height: 45px;
+  }
+
+  .stat__icon img {
+    width: 20px;
+    height: 22px;
+  }
+
+  .stat span {
+    font-size: 12px;
+  }
+
+  .stat strong {
+    font-size: 16px;
+  }
+
+  .last-list li {
+    grid-template-columns: 50px minmax(0, 1fr) auto;
+    gap: 12px;
+    font-size: 14px;
+  }
+
+  .debit-head {
+    font-size: 13px;
+  }
+
+  .card-list__item {
+    padding: 15px;
+  }
+
+  .card-list__row {
+    gap: 12px;
+  }
+
+  .card-list__row .tx-icon {
+    width: 45px;
+    height: 45px;
+  }
+
+  .card-list dl {
+    grid-template-columns: repeat(2, auto);
+  }
+
+  .card-list__details {
+    margin-left: 0;
+  }
+
+  .link-btn {
+    font-size: 12px;
+  }
+
+  .add-card,
+  .settings {
+    padding: 20px;
+  }
+
+  .add-card__intro {
+    font-size: 12px;
+  }
+
+  .settings .tabs {
+    margin-bottom: 24px;
+    gap: 0;
+    justify-content: space-between;
+  }
+
+  .profile {
+    grid-template-columns: 1fr;
+  }
+
+  .profile__photo {
+    margin: 0 auto 24px;
+  }
+
+  .profile .form-actions {
+    grid-column: 1;
+  }
+
+  .form-actions {
+    margin-top: 24px;
+  }
+}

@@ -1,0 +1,718 @@
+{
+  "profile": {
+    "name": "Charlene Reed",
+    "username": "charlenereed",
+    "email": "charlenereed@example.com",
+    "password": "demo-password",
+    "dob": "1990-01-25",
+    "presentAddress": "San Jose, California, USA",
+    "permanentAddress": "San Jose, California, USA",
+    "city": "San Jose",
+    "postalCode": "45962",
+    "country": "USA",
+    "avatar": null
+  },
+  "preferences": {
+    "currency": "USD",
+    "timezone": "(GMT-12:00) International Date Line West",
+    "notifyCurrency": true,
+    "notifyMerchant": false,
+    "notifyRecommendations": true
+  },
+  "security": {
+    "twoFactor": true
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "holder": "Eddy Cusuma",
+      "number": "3778452188901234",
+      "valid": "12/27",
+      "balance": 5756,
+      "bank": "DBL Bank",
+      "type": "Secondary",
+      "variant": "primary",
+      "blocked": false
+    },
+    {
+      "id": "c2",
+      "holder": "Eddy Cusuma",
+      "number": "3778903411274300",
+      "valid": "08/28",
+      "balance": 3210,
+      "bank": "BRC Bank",
+      "type": "Secondary",
+      "variant": "light",
+      "blocked": false
+    },
+    {
+      "id": "c3",
+      "holder": "Eddy Cusuma",
+      "number": "4485120936617560",
+      "valid": "03/29",
+      "balance": 1840,
+      "bank": "ABM Bank",
+      "type": "Classic",
+      "variant": "sky",
+      "blocked": false
+    }
+  ],
+  "contacts": [
+    {
+      "id": "livia",
+      "name": "Livia Bator",
+      "role": "CEO",
+      "photo": "livia"
+    },
+    {
+      "id": "randy",
+      "name": "Randy Press",
+      "role": "Director",
+      "photo": "randy"
+    },
+    {
+      "id": "workman",
+      "name": "Workman",
+      "role": "Designer",
+      "photo": "workman"
+    },
+    {
+      "id": "jemi",
+      "name": "Jemi Wilson",
+      "role": "Developer",
+      "photo": "jemi"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "t1",
+      "desc": "Spotify Subscription",
+      "txId": "#12548796",
+      "type": "Shopping",
+      "method": "card",
+      "cardId": "c1",
+      "date": "2026-12-11T00:30",
+      "amount": -25,
+      "status": "Pending"
+    },
+    {
+      "id": "t2",
+      "desc": "Freepik Sales",
+      "txId": "#12548797",
+      "type": "Transfer",
+      "method": "paypal",
+      "cardId": "c2",
+      "date": "2026-12-10T22:40",
+      "amount": 750,
+      "status": "Completed"
+    },
+    {
+      "id": "t3",
+      "desc": "Mobile Service",
+      "txId": "#12548798",
+      "type": "Service",
+      "method": "card",
+      "cardId": "c1",
+      "date": "2026-12-09T22:40",
+      "amount": -150,
+      "status": "Completed"
+    },
+    {
+      "id": "t4",
+      "desc": "Wilson",
+      "txId": "#12548799",
+      "type": "Transfer",
+      "method": "person",
+      "cardId": "c1",
+      "date": "2026-12-08T15:29",
+      "amount": -1050,
+      "status": "Completed"
+    },
+    {
+      "id": "t5",
+      "desc": "Emilly",
+      "txId": "#12548800",
+      "type": "Transfer",
+      "method": "person",
+      "cardId": "c1",
+      "date": "2026-12-07T22:40",
+      "amount": 840,
+      "status": "Completed"
+    },
+    {
+      "id": "t6",
+      "desc": "Deposit Paypal",
+      "txId": "#12548801",
+      "type": "Deposit",
+      "method": "paypal",
+      "cardId": "c1",
+      "date": "2026-12-06T10:15",
+      "amount": 2500,
+      "status": "Completed"
+    },
+    {
+      "id": "t7",
+      "desc": "Apple Store",
+      "txId": "#12548802",
+      "type": "Shopping",
+      "method": "card",
+      "cardId": "c2",
+      "date": "2026-12-05T18:05",
+      "amount": -450,
+      "status": "Completed"
+    },
+    {
+      "id": "t8",
+      "desc": "Netflix",
+      "txId": "#12548803",
+      "type": "Service",
+      "method": "card",
+      "cardId": "c1",
+      "date": "2026-12-04T09:00",
+      "amount": -18,
+      "status": "Completed"
+    },
+    {
+      "id": "t9",
+      "desc": "Salary December",
+      "txId": "#12548804",
+      "type": "Salary",
+      "method": "person",
+      "cardId": "c1",
+      "date": "2026-12-01T08:00",
+      "amount": 5400,
+      "status": "Completed"
+    },
+    {
+      "id": "t10",
+      "desc": "Playstation Store",
+      "txId": "#12548805",
+      "type": "Shopping",
+      "method": "card",
+      "cardId": "c3",
+      "date": "2026-11-29T21:12",
+      "amount": -85,
+      "status": "Completed"
+    },
+    {
+      "id": "t11",
+      "desc": "Uber Ride",
+      "txId": "#12548806",
+      "type": "Service",
+      "method": "card",
+      "cardId": "c2",
+      "date": "2026-11-28T23:40",
+      "amount": -32,
+      "status": "Completed"
+    },
+    {
+      "id": "t12",
+      "desc": "Michael",
+      "txId": "#12548807",
+      "type": "Transfer",
+      "method": "person",
+      "cardId": "c1",
+      "date": "2026-11-27T12:00",
+      "amount": 160,
+      "status": "Completed"
+    },
+    {
+      "id": "t13",
+      "desc": "Electricity Bill",
+      "txId": "#12548808",
+      "type": "Bill",
+      "method": "card",
+      "cardId": "c3",
+      "date": "2026-11-25T14:20",
+      "amount": -96,
+      "status": "Completed"
+    },
+    {
+      "id": "t14",
+      "desc": "Upwork Payout",
+      "txId": "#12548809",
+      "type": "Deposit",
+      "method": "paypal",
+      "cardId": "c2",
+      "date": "2026-11-23T16:45",
+      "amount": 1200,
+      "status": "Completed"
+    },
+    {
+      "id": "t15",
+      "desc": "Amazon",
+      "txId": "#12548810",
+      "type": "Shopping",
+      "method": "card",
+      "cardId": "c1",
+      "date": "2026-11-21T19:30",
+      "amount": -239,
+      "status": "Completed"
+    },
+    {
+      "id": "t16",
+      "desc": "Gym Membership",
+      "txId": "#12548811",
+      "type": "Service",
+      "method": "card",
+      "cardId": "c2",
+      "date": "2026-11-20T07:10",
+      "amount": -45,
+      "status": "Completed"
+    },
+    {
+      "id": "t17",
+      "desc": "William",
+      "txId": "#12548812",
+      "type": "Transfer",
+      "method": "person",
+      "cardId": "c3",
+      "date": "2026-11-18T13:00",
+      "amount": 90,
+      "status": "Completed"
+    },
+    {
+      "id": "t18",
+      "desc": "Internet Bill",
+      "txId": "#12548813",
+      "type": "Bill",
+      "method": "card",
+      "cardId": "c1",
+      "date": "2026-11-15T10:00",
+      "amount": -40,
+      "status": "Completed"
+    },
+    {
+      "id": "t19",
+      "desc": "Deposit from my Card",
+      "txId": "#12548814",
+      "type": "Deposit",
+      "method": "card",
+      "cardId": "c2",
+      "date": "2026-11-12T11:25",
+      "amount": 850,
+      "status": "Completed"
+    },
+    {
+      "id": "t20",
+      "desc": "Coffee House",
+      "txId": "#12548815",
+      "type": "Shopping",
+      "method": "card",
+      "cardId": "c3",
+      "date": "2026-11-10T08:40",
+      "amount": -12,
+      "status": "Completed"
+    },
+    {
+      "id": "t21",
+      "desc": "Dribbble Pro",
+      "txId": "#12548816",
+      "type": "Service",
+      "method": "card",
+      "cardId": "c1",
+      "date": "2026-11-08T17:00",
+      "amount": -8,
+      "status": "Completed"
+    },
+    {
+      "id": "t22",
+      "desc": "Salary November",
+      "txId": "#12548817",
+      "type": "Salary",
+      "method": "person",
+      "cardId": "c1",
+      "date": "2026-11-01T08:00",
+      "amount": 5400,
+      "status": "Completed"
+    },
+    {
+      "id": "t23",
+      "desc": "Flight Tickets",
+      "txId": "#12548818",
+      "type": "Shopping",
+      "method": "card",
+      "cardId": "c3",
+      "date": "2026-10-28T06:30",
+      "amount": -620,
+      "status": "Completed"
+    },
+    {
+      "id": "t24",
+      "desc": "Randy Press",
+      "txId": "#12548819",
+      "type": "Transfer",
+      "method": "person",
+      "cardId": "c3",
+      "date": "2026-10-25T20:15",
+      "amount": -300,
+      "status": "Completed"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "i1",
+      "name": "Apple Store",
+      "ago": "5h ago",
+      "amount": 450,
+      "icon": "apple"
+    },
+    {
+      "id": "i2",
+      "name": "Michael",
+      "ago": "2 days ago",
+      "amount": 160,
+      "icon": "user-yellow"
+    },
+    {
+      "id": "i3",
+      "name": "Playstation",
+      "ago": "5 days ago",
+      "amount": 1085,
+      "icon": "playstation"
+    },
+    {
+      "id": "i4",
+      "name": "William",
+      "ago": "10 days ago",
+      "amount": 90,
+      "icon": "user-pink"
+    }
+  ],
+  "charts": {
+    "weekly": {
+      "This week": [
+        {
+          "day": "Sat",
+          "deposit": 480,
+          "withdraw": 240
+        },
+        {
+          "day": "Sun",
+          "deposit": 350,
+          "withdraw": 130
+        },
+        {
+          "day": "Mon",
+          "deposit": 330,
+          "withdraw": 260
+        },
+        {
+          "day": "Tue",
+          "deposit": 480,
+          "withdraw": 370
+        },
+        {
+          "day": "Wed",
+          "deposit": 150,
+          "withdraw": 240
+        },
+        {
+          "day": "Thu",
+          "deposit": 390,
+          "withdraw": 240
+        },
+        {
+          "day": "Fri",
+          "deposit": 400,
+          "withdraw": 330
+        }
+      ],
+      "Last week": [
+        {
+          "day": "Sat",
+          "deposit": 300,
+          "withdraw": 180
+        },
+        {
+          "day": "Sun",
+          "deposit": 420,
+          "withdraw": 210
+        },
+        {
+          "day": "Mon",
+          "deposit": 260,
+          "withdraw": 310
+        },
+        {
+          "day": "Tue",
+          "deposit": 380,
+          "withdraw": 150
+        },
+        {
+          "day": "Wed",
+          "deposit": 290,
+          "withdraw": 330
+        },
+        {
+          "day": "Thu",
+          "deposit": 460,
+          "withdraw": 280
+        },
+        {
+          "day": "Fri",
+          "deposit": 220,
+          "withdraw": 190
+        }
+      ]
+    },
+    "expenseStats": [
+      {
+        "name": "Entertainment",
+        "value": 30,
+        "fill": "#343C6A"
+      },
+      {
+        "name": "Bill Expense",
+        "value": 15,
+        "fill": "#FC7900"
+      },
+      {
+        "name": "Others",
+        "value": 35,
+        "fill": "#1814F3"
+      },
+      {
+        "name": "Investment",
+        "value": 20,
+        "fill": "#FA00FF"
+      }
+    ],
+    "balance": {
+      "Half year": [
+        {
+          "m": "Jul",
+          "v": 120
+        },
+        {
+          "m": "Aug",
+          "v": 330
+        },
+        {
+          "m": "Sep",
+          "v": 250
+        },
+        {
+          "m": "Oct",
+          "v": 780
+        },
+        {
+          "m": "Nov",
+          "v": 230
+        },
+        {
+          "m": "Dec",
+          "v": 560
+        },
+        {
+          "m": "Jan",
+          "v": 620
+        }
+      ],
+      "Year": [
+        {
+          "m": "Feb",
+          "v": 300
+        },
+        {
+          "m": "Mar",
+          "v": 420
+        },
+        {
+          "m": "Apr",
+          "v": 260
+        },
+        {
+          "m": "May",
+          "v": 510
+        },
+        {
+          "m": "Jun",
+          "v": 380
+        },
+        {
+          "m": "Jul",
+          "v": 120
+        },
+        {
+          "m": "Aug",
+          "v": 330
+        },
+        {
+          "m": "Sep",
+          "v": 250
+        },
+        {
+          "m": "Oct",
+          "v": 780
+        },
+        {
+          "m": "Nov",
+          "v": 230
+        },
+        {
+          "m": "Dec",
+          "v": 560
+        },
+        {
+          "m": "Jan",
+          "v": 620
+        }
+      ]
+    },
+    "myExpense": {
+      "Half year": [
+        {
+          "m": "Aug",
+          "v": 8200
+        },
+        {
+          "m": "Sep",
+          "v": 12100
+        },
+        {
+          "m": "Oct",
+          "v": 8400
+        },
+        {
+          "m": "Nov",
+          "v": 4300
+        },
+        {
+          "m": "Dec",
+          "v": 12500
+        },
+        {
+          "m": "Jan",
+          "v": 7600
+        }
+      ],
+      "Year": [
+        {
+          "m": "Feb",
+          "v": 6100
+        },
+        {
+          "m": "Mar",
+          "v": 7300
+        },
+        {
+          "m": "Apr",
+          "v": 5400
+        },
+        {
+          "m": "May",
+          "v": 9800
+        },
+        {
+          "m": "Jun",
+          "v": 10200
+        },
+        {
+          "m": "Jul",
+          "v": 6600
+        },
+        {
+          "m": "Aug",
+          "v": 8200
+        },
+        {
+          "m": "Sep",
+          "v": 12100
+        },
+        {
+          "m": "Oct",
+          "v": 8400
+        },
+        {
+          "m": "Nov",
+          "v": 4300
+        },
+        {
+          "m": "Dec",
+          "v": 12500
+        },
+        {
+          "m": "Jan",
+          "v": 7600
+        }
+      ]
+    },
+    "debitCredit": {
+      "This week": [
+        {
+          "day": "Sat",
+          "debit": 1300,
+          "credit": 2250
+        },
+        {
+          "day": "Sun",
+          "debit": 1020,
+          "credit": 1790
+        },
+        {
+          "day": "Mon",
+          "debit": 980,
+          "credit": 1340
+        },
+        {
+          "day": "Tue",
+          "debit": 2040,
+          "credit": 1180
+        },
+        {
+          "day": "Wed",
+          "debit": 1440,
+          "credit": 2060
+        },
+        {
+          "day": "Thu",
+          "debit": 1520,
+          "credit": 1010
+        },
+        {
+          "day": "Fri",
+          "debit": 1720,
+          "credit": 2080
+        }
+      ],
+      "Last week": [
+        {
+          "day": "Sat",
+          "debit": 900,
+          "credit": 1500
+        },
+        {
+          "day": "Sun",
+          "debit": 1600,
+          "credit": 1200
+        },
+        {
+          "day": "Mon",
+          "debit": 1250,
+          "credit": 1900
+        },
+        {
+          "day": "Tue",
+          "debit": 1100,
+          "credit": 800
+        },
+        {
+          "day": "Wed",
+          "debit": 1850,
+          "credit": 1400
+        },
+        {
+          "day": "Thu",
+          "debit": 700,
+          "credit": 1650
+        },
+        {
+          "day": "Fri",
+          "debit": 1300,
+          "credit": 1100
+        }
+      ]
+    }
+  }
+}
