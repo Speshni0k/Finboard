@@ -6,6 +6,8 @@
 
 **Design:** [BankDash – Dashboard UI Kit](https://www.figma.com/community/file/1547191110121915354/bankdash-dashboard-ui-kit-admin-template-dashboard-admin-dashboard) by **Divus Motion** on Figma Community, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
+> **Front-end only.** This is a demo of the interface: there is no server, no real login and no real money. All data is mock data, and your changes stay in your own browser. The code is ready for a backend to be added later; see [Adding a backend](#adding-a-backend).
+
 ![The dashboard: cards, recent transactions and charts](docs/images/dashboard.png)
 
 ## What's inside
@@ -57,6 +59,16 @@ The Figma file also has tablet (1024 px) and phone (375 px) frames, and the smal
 - **Reset demo data.** One button in the sidebar brings everything back to the start, so you can try things without fear.
 - **Respects the visitor.** Every form field has a label and clear error messages, everything works with a keyboard, and with "reduce motion" switched on the charts appear without animation.
 - **No UI library.** Plain CSS with CSS Grid for every page layout.
+
+## Adding a backend
+
+The app was built so that a real backend can be added without rewriting the pages:
+
+- **All data lives in one place,** `src/store.jsx`. The pages never touch the JSON file or `localStorage` directly; they only call actions such as `transfer`, `addCard`, `repayLoan`, `toggleBlock` and `saveProfile`.
+- **Each action maps to one API call.** For example, `transfer` becomes `POST /api/transfers`, `repayLoan` becomes `POST /api/loans/{id}/payments`, and loading the page becomes `GET` requests instead of reading `db.json`. The pages stay the same.
+- **The data shape is already defined** by `src/data/db.json`, so it can be used as the starting point for the database tables and API responses.
+
+What a backend would add: sign-up and login, accounts stored in a database (for example ASP.NET Core or Node.js with PostgreSQL), validation on the server as well as in the forms, hashed passwords, and card numbers that are never kept in the browser.
 
 ## Built with
 
